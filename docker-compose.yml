@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  lab08:
+    build: .
+    environment:
+      # Copia estos valores desde tu instancia en AuraDB console
+      NEO4J_URI:      ${NEO4J_URI}
+      NEO4J_USERNAME: ${NEO4J_USERNAME}
+      NEO4J_PASSWORD: ${NEO4J_PASSWORD}
+    # El contenedor se destruye al terminar (útil para ver logs limpios)
+    restart: "no"
